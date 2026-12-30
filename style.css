@@ -193,3 +193,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 .hero .nums b{white-space:nowrap}
 @media(max-width:359px){.p.on{flex-basis:556px}.art{bottom:242px}.hero .nums{gap:16px 12px}.hero .nums b{font-size:26px}}
 .hero .nums li{min-width:min-content;flex-shrink:0}@media(max-width:479px){.hero .nums{display:flex;flex-wrap:wrap}.hero .nums li{max-width:28%}.hero .nums li:has(b){min-width:min-content}}
+/* 리디 그림: 세 명이 모두 보이게 오른쪽 끝에 맞춤 */
+@media(min-width:821px){.ridi .art img{width:min(124cqw,158cqh);left:auto;right:0;transform:none}}
+@media(max-width:479px){.ridi .art img{width:100%;max-width:500px;left:50%}}
+@media(min-width:821px){.ridi .txt p{max-width:15.5em;text-wrap:balance}}
