@@ -197,3 +197,12 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 @media(min-width:821px){.ridi .art img{width:min(124cqw,158cqh);left:auto;right:0;transform:none}}
 @media(max-width:479px){.ridi .art img{width:100%;max-width:500px;left:50%}}
 @media(min-width:821px){.ridi .txt p{max-width:15.5em;text-wrap:balance}}
+
+/* 교재: 마케팅 교과서가 주인공 */
+.bkf{display:grid;grid-template-columns:1.12fr 1fr;gap:18px;align-items:center;padding:34px 0}.bkf img{width:100%;border-radius:4px;box-shadow:0 14px 34px #3f27b32e}
+.bks{grid-template-columns:minmax(0,400px) minmax(0,1fr)}.bks .docs{margin-top:0}.bks .note{margin-top:22px}
+@media(max-width:900px){.bks{grid-template-columns:1fr}.bks>div:first-child{max-width:340px;order:2}}
+
+/* 유튜브 배너: 음반 그림 */
+@media(min-width:821px){.yt .art img{width:min(94cqw,128cqh);height:auto;left:50cqw;top:50%;transform:translate(-50%,-50%)}}
+@media(max-width:820px){.yt .art img{width:min(88%,400px);height:auto;left:50%;top:50%;transform:translate(-50%,-50%)}}
