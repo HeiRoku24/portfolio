@@ -183,3 +183,13 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 @media(max-width:480px){header h1{font-size:clamp(26px,7.7vw,33px)}}
 /* 홈은 맨 위에 이름과 메일이 있어 아래 줄을 숨김 */
 #view[hidden]+footer{display:none}
+
+/* 반응형: 그림을 창의 폭과 높이 중 작은 쪽에 맞춰 위아래가 잘리지 않게 함 */
+@media(min-width:821px){.art{container-type:size}.ridi .art img{width:min(170cqw,158cqh);left:59cqw;transform:translateX(-50%)}}
+@media(min-width:480px) and (max-width:820px){.ridi .art img{width:500px;left:calc(50% - 250px)}}
+@media(min-width:821px){.p{--u:min(1cqw,.98cqh)}.mz .art img{width:min(104cqw,108cqh);left:46cqw;transform:translate(-50%,-50%)}
+.bk .art .i1{width:calc(54*var(--u));left:calc(50cqw - 43*var(--u));top:calc(50cqh - 37*var(--u))}.bk .art .i2{width:calc(44*var(--u));right:auto;left:calc(50cqw + 1*var(--u));top:calc(50cqh - 40*var(--u))}}
+@media(max-width:479px){.ridi .art img{width:min(128%,500px);left:50%;transform:translateX(-50%)}}
+.hero .nums b{white-space:nowrap}
+@media(max-width:359px){.p.on{flex-basis:556px}.art{bottom:242px}.hero .nums{gap:16px 12px}.hero .nums b{font-size:26px}}
+.hero .nums li{min-width:min-content;flex-shrink:0}@media(max-width:479px){.hero .nums{display:flex;flex-wrap:wrap}.hero .nums li{max-width:28%}.hero .nums li:has(b){min-width:min-content}}
